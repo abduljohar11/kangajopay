@@ -15,6 +15,9 @@ return [
 
     'name' => env('APP_NAME', 'Laravel'),
 
+    'year' => env('APP_YEAR', date('Y')),
+    'powered_by' => env('APP_POWERED_BY', 'kangajo'),
+
     /*
     |--------------------------------------------------------------------------
     | Application Environment
